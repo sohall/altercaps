@@ -1,0 +1,27 @@
+{
+  "name": "altercaps",
+  "version": "1.0.0",
+  "description": "A Progressive Web App for formatting text with alternating capitalization",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -c-1",
+    "dev": "http-server -p 8000",
+    "build": "echo 'No build step needed - this is a static site'"
+  },
+  "keywords": [
+    "pwa",
+    "progressive-web-app",
+    "text-formatter",
+    "offline",
+    "ios"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/altercaps.git"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
